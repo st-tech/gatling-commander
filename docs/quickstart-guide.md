@@ -30,7 +30,7 @@ go install github.com/st-tech/gatling-commander@latest
 - [Gatling Operator](https://github.com/st-tech/gatling-operator/tree/main)
 - [Docker](https://www.docker.com/)
 - [Go](https://go.dev/)
-  - version: 1.20
+  - version: 1.26
 - [Google Sheets](https://www.google.com/intl/ja_jp/sheets/about/)
   - Google Sheets is required for recording load test results
 - [Google Cloud Project](https://cloud.google.com/resource-manager/docs/creating-managing-projects)
